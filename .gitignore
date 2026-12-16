@@ -1,0 +1,16 @@
+# Папки сборки
+build/
+build-*/
+cmake-build-*/
+
+# Личные настройки Qt Creator
+*.user
+*.user.*
+CMakeUserPresets.json
+
+# Временные файлы и файлы сборки
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
